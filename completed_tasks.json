@@ -1,0 +1,89 @@
+{
+    "693467084545589248": [
+        {
+            "task": "tugas algoritma",
+            "deadline": "2025-09-26 22:30",
+            "status": "\u2705 Completed",
+            "channel_id": 1420691893938819084,
+            "completed_at": "2025-09-25 16:29",
+            "last_reminder": "2025-09-25 16:26",
+            "reminder_count": 1
+        },
+        {
+            "task": "kalkulus 2",
+            "deadline": "2025-09-26 22:30",
+            "status": "\u2705 Completed",
+            "channel_id": 1420691893938819084,
+            "completed_at": "2025-09-25 16:37",
+            "last_reminder": "2025-09-25 16:23",
+            "reminder_count": 1
+        },
+        {
+            "task": "algoritma",
+            "deadline": "2025-09-26 22:30",
+            "status": "\u2705 Completed",
+            "channel_id": 1420691893938819084,
+            "completed_at": "2025-09-25 16:38",
+            "last_reminder": null,
+            "reminder_count": 0
+        },
+        {
+            "task": "percobaan",
+            "deadline": "2025-09-26 22:30",
+            "status": "\u2705 Completed",
+            "channel_id": 1420691893938819084,
+            "completed_at": "2025-09-25 16:39",
+            "last_reminder": "2025-09-25 16:37",
+            "reminder_count": 1
+        },
+        {
+            "task": "percobaan 1",
+            "deadline": "2025-09-26 23:59",
+            "status": "\u2705 Completed",
+            "channel_id": 1420691893938819084,
+            "completed_at": "2025-09-25 17:02",
+            "last_reminder": "2025-09-25 17:00",
+            "reminder_count": 1,
+            "category": "\ud83d\udcda Study",
+            "priority": "\ud83d\udfe2 Low",
+            "created_at": "2025-09-25 16:59"
+        },
+        {
+            "task": "percobaan 2",
+            "deadline": "2025-09-26 23:59",
+            "status": "\u2705 Completed",
+            "channel_id": 1420691893938819084,
+            "completed_at": "2025-09-25 17:02",
+            "last_reminder": "2025-09-25 17:02",
+            "reminder_count": 1,
+            "category": "\ud83d\udcda Study",
+            "priority": "\ud83d\udfe2 Low",
+            "created_at": "2025-09-25 17:01"
+        }
+    ],
+    "544102978085191700": [
+        {
+            "task": "Tugas buku makrab",
+            "deadline": "2025-09-26 23:59",
+            "status": "\u2705 Completed",
+            "channel_id": 1420691893938819084,
+            "completed_at": "2025-09-25 16:44",
+            "last_reminder": "2025-09-25 16:43",
+            "reminder_count": 1
+        }
+    ],
+    "453065929790717963": [
+        {
+            "task": "Tugas Agama Islam",
+            "deadline": "2025-09-26 19:00",
+            "status": "\u2705 Completed",
+            "channel_id": 1420691893938819084,
+            "completed_at": "2025-09-25 18:23",
+            "last_reminder": "2025-09-25 18:22",
+            "reminder_count": 1,
+            "category": "\ud83c\udfe0 Personal",
+            "priority": "\ud83d\udfe1 Medium",
+            "created_at": "2025-09-25 18:22"
+        }
+    ]
+}
